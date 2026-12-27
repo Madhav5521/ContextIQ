@@ -1,0 +1,146 @@
+[
+  {
+    "id": "Q1",
+    "question": "What is a neural network?",
+    "expected_answer": "A neural network is a machine learning model inspired by the human brain. It consists of interconnected processing units called neurons that recognize patterns, make predictions and solve complex problems.",
+    "relevant_sources": [
+      {
+        "source": "EDL_Module1.pdf",
+        "page": 14
+      }
+    ]
+  },
+  {
+    "id": "Q2",
+    "question": "Explain how an artificial neuron works.",
+    "expected_answer": "An artificial neuron receives input values, multiplies each input by its corresponding weight, adds a bias, applies an activation function and passes the result to the next layer.",
+    "relevant_sources": [
+      {
+        "source": "EDL_Module1.pdf",
+        "page": 15
+      },
+      {
+        "source": "EDL_Module1.pdf",
+        "page": 16
+      }
+    ]
+  },
+  {
+    "id": "Q3",
+    "question": "What are the limitations of a single layer perceptron?",
+    "expected_answer": "A single layer perceptron can learn only linearly separable patterns. It cannot solve XOR, has no hidden layers, uses a non-differentiable step function and produces only binary output.",
+    "relevant_sources": [
+      {
+        "source": "EDL_Module1.pdf",
+        "page": 20
+      }
+    ]
+  },
+  {
+    "id": "Q4",
+    "question": "Explain the architecture of a multilayer perceptron.",
+    "expected_answer": "A multilayer perceptron consists of an input layer that receives data, one or more hidden layers that perform computations and extract patterns, and an output layer that produces the final prediction or classification.",
+    "relevant_sources": [
+      {
+        "source": "EDL_Module1.pdf",
+        "page": 21
+      }
+    ]
+  },
+  {
+    "id": "Q5",
+    "question": "What are the main stages involved in neural network learning?",
+    "expected_answer": "The main stages are forward propagation, loss calculation, backpropagation and weight update. These stages help the network reduce prediction errors and improve its performance.",
+    "relevant_sources": [
+      {
+        "source": "EDL_Module1.pdf",
+        "page": 22
+      }
+    ]
+  },
+  {
+    "id": "Q6",
+    "question": "Explain forward propagation in a neural network.",
+    "expected_answer": "Forward propagation is the process in which input data passes through the input layer, hidden layers and output layer. Each neuron calculates a weighted sum, adds a bias and applies an activation function to generate an output.",
+    "relevant_sources": [
+      {
+        "source": "EDL_Module1.pdf",
+        "page": 23
+      }
+    ]
+  },
+  {
+    "id": "Q7",
+    "question": "Explain backpropagation and how it updates network weights.",
+    "expected_answer": "Backpropagation calculates the gradients of the loss with respect to weights and biases using the chain rule. An optimizer such as stochastic gradient descent updates the weights in the opposite direction of the gradient to minimize loss.",
+    "relevant_sources": [
+      {
+        "source": "EDL_Module1.pdf",
+        "page": 24
+      }
+    ]
+  },
+  {
+    "id": "Q8",
+    "question": "What are the common activation functions used in neural networks?",
+    "expected_answer": "Common activation functions include Sigmoid, Tanh, ReLU, Leaky ReLU and Softmax. They introduce non-linearity and help neural networks learn complex patterns.",
+    "relevant_sources": [
+      {
+        "source": "EDL_Module1.pdf",
+        "page": 26
+      },
+      {
+        "source": "EDL_Module1.pdf",
+        "page": 37
+      }
+    ]
+  },
+  {
+    "id": "Q9",
+    "question": "Differentiate between a neural network and a deep learning model.",
+    "expected_answer": "A neural network generally has one or two hidden layers and may require manual feature engineering. A deep learning model has multiple hidden layers, automatically learns features and is suited to complex applications.",
+    "relevant_sources": [
+      {
+        "source": "EDL_Module1.pdf",
+        "page": 35
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "question": "What is the purpose of a loss function and an optimizer?",
+    "expected_answer": "A loss function measures the difference between predicted and actual values. An optimizer adjusts weights to minimize the loss. Examples of loss functions include MSE and cross-entropy, while optimizers include Gradient Descent, SGD, Adam and RMSProp.",
+    "relevant_sources": [
+      {
+        "source": "EDL_Module1.pdf",
+        "page": 38
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "question": "Explain epoch and batch size in neural network training.",
+    "expected_answer": "An epoch is one complete pass of the entire training dataset through a neural network. Batch size is the number of samples processed together in one batch. Mini-batches improve computational efficiency and training stability.",
+    "relevant_sources": [
+      {
+        "source": "EDL_Module1.pdf",
+        "page": 40
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "question": "What are the applications, advantages and limitations of neural networks?",
+    "expected_answer": "Neural networks are used in image recognition, speech recognition, natural language processing, medical diagnosis, recommendation systems and autonomous vehicles. Their advantages include learning complex relationships and automatically extracting features. Their limitations include large data requirements, high computational cost, overfitting and difficulty in interpretation.",
+    "relevant_sources": [
+      {
+        "source": "EDL_Module1.pdf",
+        "page": 45
+      },
+      {
+        "source": "EDL_Module1.pdf",
+        "page": 46
+      }
+    ]
+  }
+]

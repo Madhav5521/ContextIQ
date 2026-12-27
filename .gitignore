@@ -1,0 +1,32 @@
+# Virtual environments
+.venv/
+.venv-test/
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Local databases
+chroma_db/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Evaluation outputs
+evaluation_results/
+hybrid_evaluation_results/
+weighted_evaluation_results/
+
+# Backup files
+app_backup.py
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
