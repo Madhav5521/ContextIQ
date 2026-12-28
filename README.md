@@ -44,6 +44,20 @@ ContextIQ is a Retrieval-Augmented Generation (RAG) application that enables use
 7. **Answer Generation:** Uses an LLM to generate answers from retrieved context.
 8. **Source Attribution:** Displays relevant document sources and page references.
 
+## Application Screenshots
+
+### Homepage
+
+![ContextIQ Homepage](screenshots/Homepage.png)
+
+### AI-Generated Response
+
+![ContextIQ AI Response](screenshots/AI%20Response.png)
+
+### PDF Processing
+
+![ContextIQ PDF Processing](screenshots/Processing.png)
+
 ## Evaluation Results
 
 ContextIQ includes a benchmark-based evaluation framework to assess retrieval performance, answer quality and citation accuracy.
