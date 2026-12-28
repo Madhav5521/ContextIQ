@@ -1,43 +1,70 @@
-# ContextIQ
+# ContextIQ – RAG Document Intelligence
 
-ContextIQ is a hybrid Retrieval-Augmented Generation (RAG)
-application that enables users to interact with PDF documents
-through natural language questions and source-grounded answers.
+**Live Demo:** https://contextiq-g3ns7fmyjdgxumsor4aku4.streamlit.app/
 
-## Features
+**GitHub Repository:** https://github.com/Madhav5521/ContextIQ
 
-- PDF document upload and processing
-- Semantic search using sentence-transformer embeddings
-- Keyword-based retrieval using BM25
-- Hybrid retrieval combining semantic and keyword search
-- ChromaDB vector storage
-- Source citations with page references
-- Conversational interface with chat history
-- Groq cloud LLM and local Ollama integration
-- Retrieval and answer evaluation framework
+ContextIQ is a Retrieval-Augmented Generation (RAG) application that enables users to interact with PDF documents through natural language. It combines semantic search and BM25 keyword retrieval to identify relevant information and generate context-aware answers with source citations.
+
+## Key Features
+
+- PDF upload and text extraction.
+- Document chunking and embedding generation.
+- Semantic search using Sentence Transformers.
+- Keyword-based retrieval using BM25.
+- Combined retrieval for improved information discovery.
+- Vector storage using ChromaDB.
+- AI-generated answers with source and page citations.
+- Conversational interface with chat history.
+- Cloud-based generation using Groq API.
+- Local LLM support using Ollama.
+- Benchmark-based performance evaluation.
 
 ## Technology Stack
 
-- Python
-- Streamlit
-- ChromaDB
-- Sentence Transformers
-- BM25
-- PyMuPDF
-- Groq API
-- Ollama
+| Category | Technologies |
+|---|---|
+| Programming Language | Python |
+| Frontend | Streamlit |
+| Vector Database | ChromaDB |
+| Embeddings | Sentence Transformers |
+| Retrieval | Semantic Search, BM25 |
+| PDF Processing | PyMuPDF |
+| Cloud LLM | Groq API |
+| Local LLM | Ollama |
 
 ## System Architecture
 
-1. PDF document upload
-2. Text extraction and chunking
-3. Embedding generation and vector storage
-4. Semantic and keyword retrieval
-5. Hybrid ranking
-6. LLM-based answer generation
-7. Answer display with source citations
+1. **Document Upload:** Users upload PDF documents.
+2. **Text Extraction:** Extracts text from uploaded PDFs.
+3. **Chunking:** Divides extracted text into smaller chunks.
+4. **Embedding Generation:** Converts text chunks into vector representations.
+5. **Indexing:** Stores document embeddings in ChromaDB.
+6. **Information Retrieval:** Combines semantic search and BM25 keyword retrieval.
+7. **Answer Generation:** Uses an LLM to generate answers from retrieved context.
+8. **Source Attribution:** Displays relevant document sources and page references.
 
-## Installation
+## Evaluation Results
+
+ContextIQ includes a benchmark-based evaluation framework to assess retrieval performance, answer quality and citation accuracy.
+
+Latest benchmark results:
+
+| Evaluation Metric | Result |
+|---|---:|
+| Precision@K | 0.25 |
+| Recall@K | 1.00 |
+| Mean Reciprocal Rank | 0.875 |
+| Answer Token F1 | 0.305 |
+| Citation Match Rate | 1.00 |
+| Citation Coverage | 1.00 |
+| Unsupported Citations | 0 |
+| Average Retrieval Time | 0.019 seconds |
+| Average Generation Time | 6.774 seconds |
+
+*Results from the latest 12-question benchmark run. Generation latency depends on model and network conditions.*
+
+## Installation and Setup
 
 Clone the repository:
 
@@ -52,38 +79,42 @@ Create a virtual environment:
 python -m venv .venv
 ```
 
+Activate the environment on Windows:
+
+```powershell
+.venv\Scripts\activate
+```
+
 Install dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Run the Application
+Configure the required environment settings and LLM credentials.
+
+Run the application:
 
 ```bash
 streamlit run app.py
 ```
 
-## Evaluation
+## Deployment
 
-The project includes a benchmark-based evaluation framework
-for measuring retrieval quality, answer quality and citations.
+ContextIQ is deployed using Streamlit Community Cloud with Groq cloud-based LLM integration.
 
-Metrics include:
+**Live Application:** https://contextiq-g3ns7fmyjdgxumsor4aku4.streamlit.app/
 
-- Precision@K
-- Recall@K
-- Mean Reciprocal Rank (MRR)
-- Answer Token F1
-- Citation Match Rate
-- Citation Coverage
-- Retrieval and Generation Latency
+## Future Improvements
 
-## Project Status
-
-Core development, hybrid retrieval, benchmark evaluation
-and cloud LLM integration are complete.
+- Reranking for improved retrieval relevance.
+- Retrieval optimization.
+- Expanded benchmark datasets.
+- Improved document management and filtering.
+- Further optimization of response latency.
 
 ## Author
 
-Madhav M Binu
+**Madhav M Binu**
+
+B.Tech – Computer Science and Engineering (AI & ML)
